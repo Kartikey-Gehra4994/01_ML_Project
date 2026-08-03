@@ -1,1 +1,306 @@
-<h1> Welcome to the Home page </h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Performance Prediction</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:linear-gradient(135deg,#667eea,#764ba2,#6a11cb,#2575fc);
+    background-size:400% 400%;
+    animation:bgMove 12s ease infinite;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.circle{
+    position:absolute;
+    border-radius:50%;
+    background:rgba(255,255,255,.12);
+    animation:float 7s infinite ease-in-out;
+}
+
+.circle:nth-child(1){
+    width:220px;
+    height:220px;
+    top:-60px;
+    left:-60px;
+}
+
+.circle:nth-child(2){
+    width:300px;
+    height:300px;
+    bottom:-100px;
+    right:-100px;
+    animation-delay:2s;
+}
+
+.circle:nth-child(3){
+    width:150px;
+    height:150px;
+    bottom:15%;
+    left:8%;
+    animation-delay:4s;
+}
+
+@keyframes float{
+    50%{
+        transform:translateY(-25px);
+    }
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    padding:55px;
+    text-align:center;
+
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.25);
+
+    border-radius:25px;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.35);
+}
+
+.logo{
+    font-size:70px;
+    margin-bottom:10px;
+}
+
+h1{
+    color:white;
+    font-size:48px;
+    margin-bottom:18px;
+}
+
+.highlight{
+    color:#FFD93D;
+}
+
+p{
+    color:#f2f2f2;
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.btn{
+
+    display:inline-block;
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    font-weight:600;
+
+    padding:16px 45px;
+
+    border-radius:50px;
+
+    background:linear-gradient(45deg,#ff512f,#dd2476);
+
+    transition:.4s;
+}
+
+.btn:hover{
+
+    transform:translateY(-5px) scale(1.05);
+
+    box-shadow:0 15px 35px rgba(255,80,80,.45);
+
+}
+
+.cards{
+
+    margin-top:55px;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:22px;
+
+}
+
+.card{
+
+    background:rgba(255,255,255,.15);
+
+    border-radius:18px;
+
+    padding:28px;
+
+    transition:.35s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    background:rgba(255,255,255,.22);
+
+}
+
+.icon{
+
+    font-size:45px;
+
+    margin-bottom:15px;
+
+}
+
+.card h3{
+
+    color:white;
+
+    margin-bottom:10px;
+
+}
+
+.card p{
+
+    font-size:15px;
+
+    margin:0;
+
+    color:#ececec;
+
+}
+
+.footer{
+
+    margin-top:40px;
+
+    color:#ddd;
+
+    font-size:14px;
+
+}
+
+@media(max-width:768px){
+
+.container{
+
+padding:35px 25px;
+
+}
+
+.logo{
+
+font-size:55px;
+
+}
+
+h1{
+
+font-size:34px;
+
+}
+
+p{
+
+font-size:16px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+
+<div class="container">
+
+<div class="logo">🎓</div>
+
+<h1>
+Student <span class="highlight">Performance</span><br>
+Prediction System
+</h1>
+
+<p>
+Predict a student's academic performance using Machine Learning.
+Our intelligent model analyzes important educational factors and
+provides accurate predictions in just a few seconds.
+</p>
+
+<a href="/predictdata" class="btn">
+🚀 Start Prediction
+</a>
+
+<div class="cards">
+
+<div class="card">
+
+<div class="icon">🤖</div>
+
+<h3>Machine Learning</h3>
+
+<p>
+Powered by a trained ML model for reliable performance prediction.
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="icon">⚡</div>
+
+<h3>Fast & Accurate</h3>
+
+<p>
+Receive instant predictions with a clean and responsive interface.
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="icon">📊</div>
+
+<h3>Smart Analysis</h3>
+
+<p>
+Understand how different student factors affect academic results.
+</p>
+
+</div>
+
+</div>
+
+<div class="footer">
+Built with ❤️ using Flask • Python • Machine Learning
+</div>
+
+</div>
+
+</body>
+</html>
